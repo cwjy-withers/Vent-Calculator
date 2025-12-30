@@ -1,0 +1,159 @@
+:root {
+    --primary-color: #005f9e;
+    /* Widex Blue-ish tone */
+    --background-color: #f4f6f8;
+    --card-background: #ffffff;
+    --text-color: #333333;
+    --border-color: #e0e0e0;
+    --hover-color: #f0f7ff;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: var(--card-background);
+    width: 100%;
+    max-width: 600px;
+    margin: 40px 20px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #444;
+}
+
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    box-sizing: border-box;
+    /* Important for padding */
+    transition: border-color 0.2s;
+}
+
+input[type="number"]:focus,
+select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 95, 158, 0.1);
+}
+
+.results-area h2 {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+th {
+    background-color: #fafafa;
+    font-weight: 600;
+    color: #555;
+}
+
+tr:hover {
+    background-color: var(--hover-color);
+}
+
+/* Column Styling */
+.col-static {
+    background-color: #ffffff;
+    /* Keep clean */
+    color: #555;
+}
+
+.col-dynamic {
+    background-color: #e3f2fd;
+    /* Light blue */
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Ensure hover state still works nicely */
+tr:hover .col-static {
+    background-color: var(--hover-color);
+}
+
+tr:hover .col-dynamic {
+    background-color: #d1e9fc;
+    /* Slightly darker blue on hover */
+}
+
+/* Tooltip style */
+.tooltip {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    line-height: 16px;
+    background-color: #ccc;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 12px;
+    margin-left: 5px;
+    cursor: help;
+}
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #888;
+}

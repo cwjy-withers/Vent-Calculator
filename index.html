@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ventilation Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Ventilation Calculator</h1>
+            <p>Select ear-tip type to view ventilation requirements.</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <label for="hearing-level">
+                    Hearing Level at 125Hz (dB HL)
+                    <span class="tooltip" title="Enter the patient's hearing level for reference">?</span>
+                </label>
+                <input type="number" id="hearing-level" placeholder="e.g. 40" min="0" max="120">
+            </div>
+
+            <div class="input-group">
+                <label for="tip-type">Type of Ear-tip / Insert</label>
+                <select id="tip-type">
+                    <!-- Options will be populated by JavaScript -->
+                </select>
+            </div>
+
+            <div class="results-area">
+                <h2>Reference Table</h2>
+                <div class="table-container">
+                    <table id="vent-table">
+                        <thead>
+                            <tr>
+                                <th>Vent Level</th>
+                                <th>Diameter (mm)</th>
+                                <th>Effect @ 125Hz</th>
+                                <th>Result @ 125Hz</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Table rows will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Based on Widex Adaptation Guide - January 2024</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

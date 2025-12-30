@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  # Service to fetch the code from GitHub
+  fetcher:
+    image: alpine/git
+    container_name: vent_calculator_fetcher
+    volumes:
+      - /data/docker/vent_calculator:/repo
+    working_dir: /repo
+    # COMMAND: logic to clone if new, or pull if exists.
+    command: >
+      sh -c "if [ ! -d .git ]; then
+        git clone https://github.com/cwjy-withers/Vent-Calculator .
+      else
+        git pull
+      fi"
+
+  # Service to serve the web files
+  web:
+    image: nginx:alpine
+    container_name: vent_calculator_web
+    restart: unless-stopped
+    ports:
+      - "8383:80" # Maps port 8383 on your OMV server to port 80 in the container
+    volumes:
+      - /data/docker/vent_calculator:/usr/share/nginx/html:ro
+    depends_on:
+      - fetcher

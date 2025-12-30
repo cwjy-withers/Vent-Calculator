@@ -22,22 +22,22 @@ const tipData = [
     },
     {
         "id": "custom_hard_tip",
-        "name": "Individuell, hård ear-tip (V. 2 EASYWEAR RIC M/P, TUNN SLANG)",
+        "name": "Individuell, hård insats (V. 2 EASYWEAR RIC M/P, TUNN SLANG)",
         "diameters": { "XS": 0.7, "S": 0.9, "M": 1.2, "L": 1.5, "XL": 1.7, "XXL": 2.1 }
     },
     {
         "id": "custom_hard_tip_hollow",
-        "name": "Individuell hård ear-tip, ihålig (med kort ventilationskanal)",
+        "name": "Individuell hård insats, ihålig (med kort ventilationskanal)",
         "diameters": { "XS": 0.5, "S": 0.6, "M": 0.8, "L": 1.0, "XL": 1.1, "XXL": 1.6 }
     },
     {
         "id": "custom_soft_tip",
-        "name": "Individuell mjuk ear-tip",
+        "name": "Individuell mjuk insats",
         "diameters": { "XS": 0.7, "S": 1.1, "M": 1.4, "L": 1.8, "XL": 2.2, "XXL": 2.9 }
     },
     {
         "id": "custom_extended_special",
-        "name": "Individuell extended/special/modulär ear-tip & HP-mottagare",
+        "name": "Individuell extended/special/modulär insats & HP-mottagare",
         "diameters": { "XS": 1.0, "S": 1.5, "M": 2.0, "L": 2.5, "XL": 3.0, "XXL": null }
     }
 ];
@@ -108,14 +108,14 @@ function renderTable(selectedTipId) {
         } else {
             const rawDiameter = selectedTip.diameters[level];
             diameter = (rawDiameter === null || rawDiameter === undefined)
-                ? "Not Available"
+                ? "Ej tillgänglig"
                 : rawDiameter.toFixed(1) + " mm";
         }
 
         diameterCell.textContent = diameter;
         diameterCell.classList.add('col-static');
         // Style 'Not Available' differently
-        if (diameter === "Not Available") {
+        if (diameter === "Ej tillgänglig") {
             diameterCell.style.color = "#999";
             diameterCell.style.fontStyle = "italic";
         }

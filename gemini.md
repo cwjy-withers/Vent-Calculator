@@ -62,7 +62,7 @@ Use the following structured data to build the calculator logic:
     },
     {
       "id": "custom_hard_tip",
-      "name_sv": "Individuell, hård ear-tip (V. 2 EASYWEAR RIC M/P, TUNN SLANG)",
+      "name_sv": "Individuell hård ear-tip (V.2 EASYWEAR RIC M/P, TUNN SLANG)",
       "diameters_mm": {
         "XS": 0.7,
         "S": 0.9,
@@ -74,7 +74,7 @@ Use the following structured data to build the calculator logic:
     },
     {
       "id": "custom_hard_tip_hollow",
-      "name_sv": "Individuell hård ear-tip, ihålig (med kort ventilationskanal)",
+      "name_sv": "Individuell hård ear-tip, ihålig med kort ventilationskanal (V.2 EASYWEAR RIC S/M/P, TUNN SLANG)",
       "diameters_mm": {
         "XS": 0.5,
         "S": 0.6,
